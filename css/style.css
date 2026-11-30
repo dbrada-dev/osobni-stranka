@@ -193,7 +193,56 @@ thead tr {
 }
 
 @media (prefers-contrast: more) {
-  /* TODO */
+  :root {
+    --color-bg: #ffffff;
+    --color-surface: #ffffff;
+    --color-surface-alt: #e6e6e6;
+    --color-text: #000000;
+    --color-text-inverted: #ffffff;
+    --color-accent: #6b3800;
+    --color-border: #000000;
+    --shadow: transparent;
+    --color-primary: #ffb3b3;
+  }
+  nav a {
+    text-decoration: underline;
+    text-decoration-thickness: 2px;
+    text-underline-offset: 0.15em;
+  }
+  header,
+  footer {
+    background-image: none;
+    background-color: var(--color-primary);
+  }
+  header,
+  footer,
+  nav a,
+  .card,
+  th,
+  td {
+    border-width: 2px;
+  }
+  table {
+    border: 2px solid var(--color-border);
+  }
+  a,
+  .card {
+    box-shadow: none;
+  }
+}
+
+@media (prefers-contrast: more) and (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: #000000;
+    --color-surface: #000000;
+    --color-surface-alt: #1f1f1f;
+    --color-text: #ffffff;
+    --color-text-inverted: #000000;
+    --color-accent: #ffb84d;
+    --color-border: #ffffff;
+    --shadow: transparent;
+    --color-primary: #660000;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
