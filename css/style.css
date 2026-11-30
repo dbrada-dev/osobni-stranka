@@ -4,6 +4,7 @@
   --color-bg: #f6f6f6;
   --color-surface: #ffffff;
   --color-surface-alt: #bfbfbf;
+  --color-surface-transparent: rgba(255, 255, 255, 0.6);
   --color-text: #1f1f1f;
   --color-text-inverted: #e9e9e9;
   --color-accent: #a75a01;
@@ -124,7 +125,8 @@ thead tr {
 }
 
 .card {
-  background-color: var(--color-surface);
+  background-color: var(--color-surface-transparent);
+  backdrop-filter: blur(8px);
   margin-bottom: 1rem;
   padding: 1.25rem;
   border: 1px solid var(--color-border);
@@ -206,6 +208,7 @@ thead tr {
     --color-bg: #0a0a0a;
     --color-surface: #1a1a1a;
     --color-surface-alt: #303030;
+    --color-surface-transparent: rgba(26, 26, 26, 0.6);
     --color-text: #e5e5e5;
     --color-text-inverted: #202020;
     --color-accent: #f98000;
@@ -220,6 +223,7 @@ thead tr {
     --color-bg: #ffffff;
     --color-surface: #ffffff;
     --color-surface-alt: #e6e6e6;
+    --color-surface-transparent: #ffffff;
     --color-text: #000000;
     --color-text-inverted: #ffffff;
     --color-accent: #6b3800;
@@ -251,6 +255,7 @@ thead tr {
   a,
   .card {
     box-shadow: none;
+    backdrop-filter: none;
   }
 }
 
@@ -259,6 +264,7 @@ thead tr {
     --color-bg: #000000;
     --color-surface: #000000;
     --color-surface-alt: #1f1f1f;
+    --color-surface-transparent: #000000;
     --color-text: #ffffff;
     --color-text-inverted: #000000;
     --color-accent: #ffb84d;
@@ -281,7 +287,10 @@ thead tr {
 }
 
 @media (prefers-reduced-transparency: reduce) {
-  /* TODO */
+  .card {
+    background-color: var(--color-surface);
+    backdrop-filter: none;
+  }
 }
 
 @media (forced-colors: active) {
