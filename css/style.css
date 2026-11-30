@@ -294,5 +294,34 @@ thead tr {
 }
 
 @media (forced-colors: active) {
-  /* TODO */
+  header,
+  footer,
+  .card {
+    border: 2px solid CanvasText;
+    box-shadow: none;
+  }
+
+  nav a {
+    border: 2px solid ButtonBorder;
+    background-color: Canvas;
+    color: LinkText;
+  }
+
+  nav a:hover,
+  nav a:focus {
+    background-color: Canvas;
+    color: LinkText;
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  a:focus {
+    outline: 3px solid Highlight;
+    outline-offset: 2px;
+  }
+
+  th,
+  td {
+    border: 1px solid CanvasText;
+  }
 }
