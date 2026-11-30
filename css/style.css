@@ -1,4 +1,6 @@
 :root {
+  color-scheme: light dark;
+
   --color-bg: #f6f6f6;
   --color-surface: #ffffff;
   --color-surface-alt: #bfbfbf;
@@ -178,7 +180,15 @@ thead tr {
 
 @media (prefers-color-scheme: dark) {
   :root {
-    /* TODO */
+    --color-bg: #0a0a0a;
+    --color-surface: #1a1a1a;
+    --color-surface-alt: #303030;
+    --color-text: #e5e5e5;
+    --color-text-inverted: #202020;
+    --color-accent: #f98000;
+    --color-border: #6e6e6e;
+    --shadow: rgba(0, 0, 0, 0.45);
+    --color-primary: #882525;
   }
 }
 
