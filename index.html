@@ -8,28 +8,27 @@
   <title>David Brada – osobní stránka</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-  <a class="skip-link" href="#obsah">Přejít na obsah</a>
-
+<body class="container">
   <header class="site-header">
     <h1>David Brada</h1>
     <p>Mám rád hory.</p>
-    <nav aria-label="Hlavní navigace">
-      <ul>
-        <li><a href="#o-mne">O mně</a></li>
-        <li><a href="#projekty">Projekty</a></li>
-        <li><a href="#dovednosti">Dovednosti</a></li>
-        <li><a href="#kontakt">Kontakt</a></li>
-      </ul>
-    </nav>
   </header>
 
-  <main id="obsah">
+  <nav aria-label="Hlavní navigace">
+    <ul>
+      <li><a href="#o-mne">O mně</a></li>
+      <li><a href="#projekty">Projekty</a></li>
+      <li><a href="#dovednosti">Dovednosti</a></li>
+      <li><a href="#kontakt">Kontakt</a></li>
+    </ul>
+  </nav>
 
+
+  <main id="obsah">
     <section id="o-mne" class="card" aria-labelledby="o-mne-nadpis">
       <h2 id="o-mne-nadpis">O mně</h2>
-      <img src="img/penguin.png" height="50" alt="">
       <p>Rád se zabývám linuxem. Programuju v Rustu.</p>
+      <img src="img/penguin.png" height="50" alt="">
     </section>
 
     <section id="projekty" aria-labelledby="projekty-nadpis">
@@ -51,7 +50,7 @@
       </article>
     </section>
 
-    <section id="dovednosti" aria-labelledby="dovednosti-nadpis">
+    <section class="card" id="dovednosti" aria-labelledby="dovednosti-nadpis">
       <h2 id="dovednosti-nadpis">Dovednosti</h2>
       <table>
         <caption>Úrovně dovedností</caption>
@@ -64,11 +63,11 @@
         <tbody>
           <tr>
             <th scope="row">Java</th>
-            <td>####.</td>
+            <td>####_</td>
           </tr>
           <tr>
             <th scope="row">Rust</th>
-            <td>###..</td>
+            <td>###_ _</td>
           </tr>
         </tbody>
       </table>
@@ -81,7 +80,6 @@
         <p>GitHub: <a href="https://github.com/dbrada-dev">dbrada-dev</a></p>
       </address>
     </section>
-
   </main>
 
   <footer>
