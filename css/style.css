@@ -77,7 +77,8 @@ nav {
   grid-area: nav;
 }
 
-nav a {
+nav a,
+.skip-link {
   display: block;
   padding: 0.75rem 1rem;
   background-color: var(--color-surface);
@@ -91,8 +92,12 @@ nav a {
 }
 
 nav a:hover,
-nav a:focus {
+nav a:focus,
+.skip-link:hover, 
+.skip-link:focus {
   background-color: var(--color-primary);
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
 }
 
 nav ul {
@@ -124,6 +129,11 @@ thead tr {
   background-color: var(--color-surface-alt);
 }
 
+.break-link {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
 .card {
   background-color: var(--color-surface-transparent);
   backdrop-filter: blur(8px);
@@ -152,12 +162,17 @@ thead tr {
 
   display: grid;
   grid-template-areas:
+    "skip-link"
     "header"
     "nav"
     "main"
     "footer";
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
+}
+
+.skip-link {
+  grid-area: skip-link;
 }
 
 .sr-only {
@@ -198,6 +213,7 @@ thead tr {
     padding: 1rem;
 
     grid-template-areas:
+      "skip-link skip-link"
       "header header"
       "main nav"
       "footer footer";
@@ -243,7 +259,8 @@ thead tr {
     --shadow: transparent;
     --color-primary: #ffb3b3;
   }
-  nav a {
+  nav a,
+  .skip-link {
     text-decoration: underline;
     text-decoration-thickness: 2px;
     text-underline-offset: 0.15em;
@@ -257,6 +274,7 @@ thead tr {
   footer,
   nav a,
   .card,
+  .skip-link,
   th,
   td {
     border-width: 2px;
@@ -290,7 +308,8 @@ thead tr {
   html {
     scroll-behavior: auto;
   }
-  nav a, a {
+  nav a, a,
+  .skip-link {
     transition: none;
   }
   .card {
@@ -313,14 +332,17 @@ thead tr {
     box-shadow: none;
   }
 
-  nav a {
+  nav a,
+  .skip-link {
     border: 2px solid ButtonBorder;
     background-color: Canvas;
     color: LinkText;
   }
 
   nav a:hover,
-  nav a:focus {
+  nav a:focus,
+  .skip-link:hover,
+  .skip-link:focus{
     background-color: Canvas;
     color: LinkText;
     outline: 3px solid Highlight;
