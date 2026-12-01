@@ -15,9 +15,9 @@ a u každého hash commitu, který ho opravil (najdete ho v `git log --oneline`)
 
 | Problém | Jak jsem ho našel | Oprava (commit) | Kritérium WCAG |
 | --- | --- | --- | --- |
-| Links overflow at 320px | Testing | `next` | 1.4.10 |
-| No skip to content button | Testing | `next` | 2.4.1 |
-| Nav hover (and focus) does not contrast enough | Testing | `next` | 1.4.11 / 2.4.7 |
+| Links overflow at 320px | Testing | `af98df9` | 1.4.10 |
+| No skip to content button | Testing | `af98df9` | 2.4.1 |
+| Nav hover (and focus) does not contrast enough | Testing | `af98df9` | 1.4.11 / 2.4.7 |
 
 ## Test media rules
 
