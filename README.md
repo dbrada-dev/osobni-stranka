@@ -1,4 +1,14 @@
-# Media rules
+# Osobní stránka
+
+Jednoduchá statická osobní vizitka s moderním responzivním CSS. Stránka představuje mé zaměření, přehled vybraných projektů v Javě a Rustu, přehled dovedností a kontaktní údaje.
+
+Web je navržen s důrazem na přístupnost (splňuje WCAG 2.2 úrovně AA), plnou ovladatelnost z klávesnice a podporu systémových uživatelských preferencí.
+
+## Nasazená verze
+
+- **GitHub Pages:** [https://dbrada-dev.github.io/osobni-stranka/](https://dbrada-dev.github.io/osobni-stranka)
+
+## Media rules
 
 | Pravidlo | Co se mění a proč |
 | :--- | :--- |
